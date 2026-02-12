@@ -1,4 +1,4 @@
-🗄️ C KV Backend --- Tiny Key-Value Database Serverm
+🗄️ C KV Backend --- Tiny Key-Value Database Server
 =================================================
 
 A lightweight, minimal, and educational **key-value store backend written in pure C**, accessible over TCP using simple text-based commands. This project demonstrates core systems programming concepts including sockets, in-memory data structures, and server design.
